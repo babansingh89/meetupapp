@@ -1,50 +1,98 @@
-# Welcome to your Expo app 👋
+# Meetup
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A school management mobile application built with React Native and Expo, providing separate interfaces for students and teachers.
 
-## Get started
+## Features
 
-1. Install dependencies
+### Teachers
+- **Dashboard** — Overview of activities and statistics
+- **Post Creation** — Create and publish posts for students
+- **Attendance Management** — Mark and track student attendance
+- **In/Out Time** — Configure attendance time windows
+- **View Posts** — Browse and manage published posts
+- **Notifications** — View and manage notification preferences
 
+### Students
+- **Dashboard** — View announcements and activity overview
+- **View Posts** — Browse teacher posts with rich content
+- **Attendance** — View personal attendance records
+- **Notifications** — View and configure notification preferences
+- **Profile** — Manage account and change password
+
+### Common
+- **Authentication** — Login and session management
+- **Confirmation Dialogs** — Reusable confirmation prompts
+
+## Tech Stack
+
+- **Framework**: React Native with Expo Router (file-based routing)
+- **Language**: TypeScript / JavaScript
+- **Navigation**: React Navigation (Drawer, Stack, Bottom Tabs)
+- **Storage**: React Native Async Storage
+- **Push Notifications**: Firebase Cloud Messaging
+- **UI**: React Native Calendars, Reanimated, SVG, WebView
+- **Rich Text**: Pell Rich Editor with HTML rendering
+- **Media**: Image picker and document picker
+
+## Prerequisites
+
+- Node.js 18+
+- npm or yarn
+- Expo CLI
+- Android Studio (for Android emulation) or Xcode (for iOS emulation)
+
+## Getting Started
+
+1. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+2. **Start the development server**
    ```bash
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+3. **Run on a platform**
+   ```bash
+   # Android
+   npm run android
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+   # iOS
+   npm run ios
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+   # Web
+   npm run web
+   ```
 
-## Get a fresh project
+## Project Structure
 
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+app/
+├── Common/            # Shared components (header, password change)
+├── ConfirmationDialog/  # Reusable confirmation dialog
+├── Home/              # Login and home screens
+├── Notification/      # Notification settings
+├── Student/           # Student-facing screens
+├── Teacher/           # Teacher-facing screens
+└── Utils/             # Config, session, and context providers
+components/            # Reusable UI components
+constants/             # App-wide constants
+hooks/                 # Custom React hooks
+assets/                # Images and static assets
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Scripts
 
-## Learn more
+| Command | Description |
+|---------|-------------|
+| `npm start` | Start Expo development server |
+| `npm run android` | Run on Android device/emulator |
+| `npm run ios` | Run on iOS device/simulator |
+| `npm run web` | Run in web browser |
+| `npm run lint` | Run ESLint |
+| `npm run reset-project` | Reset to blank project |
 
-To learn more about developing your project with Expo, look at the following resources:
+## License
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Private project.
