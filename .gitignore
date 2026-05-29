@@ -40,4 +40,12 @@ app-example
 
 # generated native folders
 /ios
-/android
+
+# android build outputs (keep source, exclude build artifacts)
+android/app/build/
+android/app/.cxx/
+android/.gradle/
+android/build/
+android/local.properties
+*.keystore
+

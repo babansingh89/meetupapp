@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "216901533427",
+    "project_id": "meetup-75bfe",
+    "storage_bucket": "meetup-75bfe.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216901533427:android:80d738539c649496ae0186",
+        "android_client_info": {
+          "package_name": "com.anonymous.meetup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrdX3W2eYSuozX6_O15sVmplzEhy5kTVM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:216901533427:android:fe5b09fb4e334dd8ae0186",
+        "android_client_info": {
+          "package_name": "com.meetupschool.meetup"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCrdX3W2eYSuozX6_O15sVmplzEhy5kTVM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
